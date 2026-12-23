@@ -1,0 +1,7 @@
+/build/
+/.vs/
+*.user
+*.suo
+*.dll
+*.exe
+*.pdb

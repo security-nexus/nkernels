@@ -1,0 +1,2 @@
+# Preserve imported source and raw receipts byte for byte across platforms.
+* -text

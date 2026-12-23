@@ -1,0 +1,389 @@
+Glyphshell.NativeKernels Public License
+Version 1.0
+SPDX reference for these public terms: LicenseRef-Glyphshell-NativeKernels-Public-1.0
+
+Copyright © 2026 Shane Spahr
+Commercial licensing contact: https://www.shanespahr.com
+
+1. Scope and acceptance
+
+The Software is the Glyphshell.NativeKernels source, binaries, examples and
+materials designated by the Licensor under this license. The Licensor is the
+rights holder or authorized licensor named in the release notice. Separately
+identified third-party material keeps its own terms. “You” means the
+individual or organization exercising a permission. Employees and individual
+contractors working under an organization’s direction exercise its
+permission on its behalf. An individual’s unrelated personal use is
+evaluated separately. Exercising a permission carries the conditions
+applicable to that use. Obtaining a public copy does not accept a separate
+agreement. Section 7 specifies when a breach affects a single project or
+deployment and when it affects an organization’s public permissions.
+
+2. Royalty-free public grant
+
+The Licensor grants you a worldwide, nonexclusive, royalty-free copyright
+license to run, copy, modify, display, perform and distribute the Software,
+including modified versions, for the purposes in paragraphs (a)–(d).
+Paragraph (e) provides a narrower internal trial. The grant lasts for the
+duration of copyright, subject to the stated limits and section 7. Each
+activity must qualify on its own. Sections 3 and 4 apply. Public permissions
+require no registration.
+
+(a) Government. National, tribal, regional, state and local governments,
+their agencies, and authorities established by law to perform public
+functions may use the Software for their official functions, including
+production. This includes a statutory public hospital, university, utility
+or port authority when carrying out its legally assigned public functions.
+An intergovernmental organization established by treaty or agreement among
+governments qualifies for its official functions. A state-owned enterprise
+qualifies under this paragraph only for an expressly delegated public
+function. Fees collected in carrying out an assigned public function do not
+alone disqualify it. An activity conducted on an entity’s own commercial
+account is assessed under the other grants. Paid contractors and
+subcontractors qualify only while acting on the authority’s behalf and under
+its direction for those functions. A vendor’s own general-purpose commercial
+product requires its own permission. Mandatory procurement rules apply.
+
+(b) Education. An institution authorized to award degrees in its
+jurisdiction may use the Software in instruction it provides and
+academically controls, including tuition-bearing classes, continuing
+education, assignments, assessment, recordings, and course labs. Its
+faculty, teaching assistants, and students may use the Software for those
+activities. Delivery online and the source of tuition do not change this
+permission. Other schools, instructors, community programs, and employers
+may use it for bona fide human instruction and self-study, subject to
+section 3(a). An employer may train its own workforce internally. Ordinary
+teaching salaries and reimbursement of teaching expenses are permitted.
+An independent instructor may also sell a qualifying workshop for profit
+under section 3(a).
+
+A learner has direct permission for personal study, assigned coursework, and
+assessment, even if a commercial training provider has failed to obtain its
+own license. A learner owes no separate course license fee. This permission
+does not extend to organizing, marketing, or delivering a commercial
+training offering on the provider's behalf.
+
+(c) Research. You may use the Software without a time limit to investigate
+scientific or technical questions, compare methods, reproduce findings, and
+prepare and share research results. This includes privately funded,
+sponsored, academic, government and in-house company research. Funding,
+confidentiality, your employer, or the possibility of later
+commercialization does not by itself change a research activity’s status.
+
+Testing by or for a business to decide whether to adopt the Software for a
+specific commercial application is evaluation under section 2(e). That
+activity must fit its trial period and conditions or be separately licensed.
+Calling an adoption benchmark research, or also publishing its results, does
+not extend the trial. A project can include both activities. A scientific
+investigation may continue after the adoption trial ends, provided it
+qualifies on its own. Developing or validating a commercial product for
+operation or release, fulfilling an operational customer deliverable, or
+using results for live business decisions requires permission under section
+3(b) unless another public grant expressly covers the activity.
+
+Qualifying research or noncommercial model training may use the Software
+with section 4 credit. Where the Licensor’s copyright permission is
+required, copying the source to train, fine-tune or validate a model for
+commercial use, service or release requires separate permission. This
+includes a proprietary internal business model and a hosted API, even if the
+weights are never distributed. Using the library as a computational
+dependency is assessed under the grant for that use.
+
+Later commercial use by someone else of weights lawfully produced and
+released through qualifying research does not, by itself, create a fee or
+retroactively change the researcher’s permission. The recipient must comply
+with the model’s own terms and obtain any needed rights if it copies
+protected Software expression contained in or reproduced from the model,
+uses the Software for additional training or inference, or includes the
+Software in a product or service. The same rule applies to a genuinely later
+change of purpose by the researcher. Training undertaken from the outset for
+a commercial deployment falls under the preceding paragraph. The Licensor
+claims no ownership of weights solely because the Software was used.
+Applicable legal exceptions remain available.
+
+(d) Noncommercial use. You may use the Software for personal, charitable,
+community or other activities whose primary purpose, when you undertake
+them, is neither commercial advantage nor monetary compensation for you or a
+party on whose behalf you act. Incidental or later benefit to an unrelated
+business does not by itself change the character of a hobby or community
+project. Each later deployment or reuse is assessed on its own purpose.
+Qualifying noncommercial production is permitted. Donations, general grants,
+ordinary salaries and reasonable cost recovery do not by themselves change
+an activity’s purpose.
+
+(e) Internal company evaluation. An organization may install, run and
+compile the Software, make local test changes and integrate it into an
+isolated non-production prototype to decide whether to adopt or purchase it.
+No registration is required. The trial runs once for 30 consecutive calendar
+days starting on the first day of actual evaluation. Employees and
+individual contractors under the organization’s direction may participate.
+Affiliates under common control sharing the evaluation, its deployments or
+its team use the same clock. An affiliate doing its own genuinely separate
+evaluation has its own clock. Moving an existing evaluation to another
+entity, team, release or project does not restart it. The Licensor may
+extend it in writing.
+
+Internal benchmarks, purchase recommendations and historical data are
+permitted if the test cannot affect live systems or operational decisions.
+The trial excludes customer pilots, external deliverables and production
+traffic. Obtain the applicable commercial permission before the first such
+use. At expiry, cease evaluation and disable evaluation deployments unless
+another grant independently covers the next use. You may retain benchmark
+results, decision records and inactive archival copies. The internal
+dependency or project credit in section 4(b) suffices.
+
+3. Commercial licensing and reserved uses
+
+(a) Commercial training. A fee-bearing written license is required before a
+commercial bootcamp operator, corporate training vendor, or paid online
+course platform uses the Software to develop, market, deliver, assess or
+host a training offering it sells. This includes paid seats, employer-paid
+training engagements, subscriptions and bundled labs or credentials. The
+provider obtains the license even when the Software or an individual seat
+carries no separate charge. A provider cannot avoid this requirement through
+university branding, academic credit, an affiliate, or by hiring an
+independent instructor to deliver its offering.
+
+An individual instructor may charge for a workshop they personally teach and
+offer directly to learners on their own account, live or through their own
+recorded instruction. The instructor may sell through a wholly owned
+teaching company or use a service that merely hosts material or processes
+payments. Fees, duration, cohort size and business form alone do not
+determine eligibility.
+
+The seller and its role in the particular offering govern. An academy or
+training business that enrolls learners in a bootcamp taught by a roster of
+instructors, or a course marketplace that sells the course as its own
+offering, must license its use. A solo operator also acts as a commercial
+bootcamp provider when selling a structured career-training program that
+bundles instruction with vocational services such as job placement. A
+workforce training engagement sold to an employer is corporate training even
+if one instructor teaches it. An employer merely paying an employee’s
+admission to an independently offered public workshop does not convert the
+workshop into a corporate engagement.
+
+An institution’s own instruction under section 2(b) remains free. A
+general-purpose platform that merely transmits university materials and
+neither runs nor redistributes the Software nor sells the course as its own
+owes no training fee solely for that service. A vendor embedding the library
+in a paid platform or operating a paid numerical lab must license its own
+use. A provider may offer a genuinely free public class under section 2(b).
+
+(b) Commercial development and production. Except for an activity expressly
+covered by section 2, obtain a written commercial license before integrating
+the Software into a commercial product beyond the internal trial, supplying
+it to customers, operating a commercial service, deploying it in internal
+business operations, or using it for live transactions or operational
+decisions. The first operational use counts, including a limited or unpaid
+pilot. Official government production under section 2(a), academic
+instructional systems under section 2(b), qualifying research computation
+under section 2(c), and noncommercial operations under section 2(d) retain
+their public permissions.
+
+(c) Commercial terms. A commercial grant requires a separate written
+agreement with the Licensor or its authorized agent. For the uses it
+expressly covers, a signed order controls over conflicting public terms
+between its parties. An independent qualifying public use remains subject to
+its own terms. Section 4 credit applies unless the Licensor expressly varies
+it in writing for identified uses within its rights. Third-party notices and
+mandatory law continue to apply.
+
+(d) Separate implementations. A permitted fork or port directly adapts the
+licensed code, identifies the result as a modified version of
+Glyphshell.NativeKernels and keeps the covered changes under this license. It may
+be kept private for a section 2 purpose. If distributed, section 4(e)
+applies. This includes whole-library ports and translations made with a
+model. A “separate implementation” under this paragraph is a reconstruction
+from Software-derived material developed to stand outside that identified
+line of adaptations or to place the covered implementation under other
+terms. The public grant excludes copying or adapting protected expression to
+prepare a blueprint, specification or abstracted pattern for such a
+reconstruction or to generate it directly or through others. A later label
+or credit alone does not turn a separately commissioned reconstruction into
+a direct port. An inadvertent notice omission in a genuine fork is governed
+by sections 4 and 7. Separate written rights are available under section
+3(c). Independent development, public mathematics, applicable fair use and
+mandatory rights, including qualifying observation, testing and
+interoperability, remain available.
+
+4. Attribution and redistribution
+
+(a) Required credit. Identify the Software by its name,
+"Glyphshell.NativeKernels", and identify the copyright holder named in its
+release notice. A sufficient credit is "Uses Glyphshell.NativeKernels" followed
+by the release's copyright notice. Equivalent wording, including a
+conventional software citation naming both, is sufficient. Retain existing
+copyright and attribution notices. Apply each rule below that fits how you
+use or share the Software.
+
+(b) Private and internal use. Keep the credit with the installed copy or in
+a dependency inventory, project notice, or other record readily accessible
+to the people using that copy. An unaltered package containing the required
+credit satisfies this requirement for a private user working alone. One
+record can cover repeated runs of the same deployment.
+
+(c) Applications, services, and teaching. When others use an application,
+API, or hosted service incorporating the Software, make the credit readily
+accessible to those users, for example in an About page, notices screen,
+user guide, or API documentation. For instruction, put the credit in
+materials available to the learners, such as the syllabus, slides, lab
+guide, or recording credits. For restricted systems or classes, provide
+credit to the authorized audience through the same access controls.
+
+(d) Externally shared outputs. When you publish or deliver work outside your
+organization and know or reasonably should know that it contains results
+materially computed with the Software, give credit in the work, accompanying
+documentation or delivered metadata. This includes papers, reports, plots,
+datasets and model artifacts. If you train a model on covered source under
+this license and publish or externally distribute the resulting weights,
+give the section 4(a) credit in the model card or documentation accompanying
+the weights, even if the Software did not execute the training. This is the
+training party’s duty and does not change the downstream weights rule in
+section 2(c). Credit is required for a qualifying confidential delivery to a
+research sponsor or government agency, or to a customer where a commercial
+order applies section 4. Giving credit supplies no permission for an
+operational customer deliverable. One accessible notice may cover an
+identified collection, API or stream. For internal work, the accessible
+dependency or project record in section 4(b) suffices. Internal memos, plots
+and intermediate artifacts need no individual notice. Section 4(c) governs
+applications, services and instruction. No confidential material must be
+published.
+
+(e) Copies and modified versions. Whenever you distribute the Software or a
+modified version in reliance on this public grant, in source or binary form,
+include this license, the required credit and applicable notices with it or
+its accompanying documentation. Identify forks and ports as modified
+versions of Glyphshell.NativeKernels and clearly mark your changes, including in
+binary-only distributions. On distribution, you grant each recipient the
+same section 2 permissions for your modifications to covered code, including
+translations, under the same terms and conditions. You must have the rights
+to make that grant and may not impose additional terms that curtail it.
+Recipients receive rights in the original Software directly from the
+Licensor. This pass-through applies to all distributed covered changes.
+Independent code in a larger product may retain its own terms. You may
+supply only a modified binary. Recipients can modify the binary or source
+they otherwise lawfully possess. You need not supply source, patches or
+build tools. A separately signed commercial order governs distribution under
+its own grant as provided in section 3(c).
+
+(f) Outputs and recipients. The output-credit duty is your obligation when
+you use the Software. You retain whatever rights you otherwise have in your
+outputs and may choose their license, subject to section 4(e) for any
+covered code they contain. A person who merely receives numerical results
+need not accept this license to read or use those results.
+
+5. Reserved rights and contributions
+
+This public license grants copyright permissions only and grants no express
+patent license. You may use the project name to identify the Software and
+give credit. Other trademark rights are reserved. Credit does not imply
+authorship of your changes, sponsorship or endorsement.
+
+The public grant transfers no ownership. Each rights holder may use its own
+code on other terms. The Licensor may offer closed-source, OEM, white-label,
+or other commercial arrangements to the extent its rights permit, subject to
+existing grants. A participant retains any copyright it owns in its
+contributions. A public fork grants recipients the permissions in section
+4(e).
+
+Before including an outside contribution in a separately licensed release,
+the Licensor must hold sufficient rights from its owner. A separately
+accepted, nonexclusive contributor agreement may authorize reproduction,
+modification, distribution, commercial sublicensing, and omission or
+substitution of credit in specified commercial licenses to the extent
+legally permitted. No such rights are inferred solely from a public
+submission. Existing contributor agreements and third-party terms govern the
+material they cover.
+
+6. Warranty and liability
+
+DISCLAIMER OF WARRANTY. TO THE EXTENT PERMITTED BY APPLICABLE LAW, THE
+LICENSOR AND CONTRIBUTORS PROVIDE THE SOFTWARE AS IS, WITHOUT EXPRESS OR
+IMPLIED WARRANTIES OR CONDITIONS, INCLUDING MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, AND NONINFRINGEMENT. THEY HAVE NO OBLIGATION TO PROVIDE
+MAINTENANCE, SUPPORT, OR UPDATES.
+
+LIMITATION OF LIABILITY. TO THE EXTENT PERMITTED BY APPLICABLE LAW, THE
+LICENSOR AND CONTRIBUTORS ARE NOT LIABLE FOR DAMAGES ARISING FROM THIS
+LICENSE OR THE USE OF OR INABILITY TO USE THE SOFTWARE, INCLUDING DIRECT,
+INDIRECT, INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES, LOST PROFITS OR
+REVENUE, LOSS OF DATA, OR BUSINESS INTERRUPTION, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGES. THIS LIMITATION APPLIES ONLY TO THE EXTENT THE
+PARTICULAR LIABILITY MAY LAWFULLY BE LIMITED OR EXCLUDED.
+
+7. Written notice, cure and termination
+
+(a) Notice. A written notice must identify the condition, breach and
+affected activity with reasonable specificity. Receipt occurs on actual
+receipt or documented delivery in retrievable form to a current postal
+address, email inbox or private messaging account you designate or publicly
+list for the relevant licensing, legal or project correspondence. A public
+issue post, an unconfirmed send or a bounced message alone does not
+establish receipt. For an organization, a project contact can receive
+project notice. The 30-day period for organization-wide termination starts
+only on receipt by its designated or publicly listed licensing or legal
+contact, or an authorized representative for organization-wide notices. An
+organization-wide notice must identify the affected project and state the
+consequence of an uncured breach for the organization. Delivery of that
+notice to an authorized organization-wide contact also serves as project
+notice. Applicable mandatory notice rules govern.
+
+(b) Ordinary cure. Except for the immediate project consequence in paragraph
+(c), you have 30 calendar days after receipt of effective notice to correct
+the breach. Timely correction preserves the grant. An inadvertent repeat,
+including a new credit omission in another department, receives the ordinary
+cure period. If the breach identified by a project-only notice remains
+uncured at the end of its 30-day period, that project’s public permissions
+terminate automatically. If the breach remains uncured 30 days after notice
+effective for you as an individual or for the organization as a whole, all
+of that licensee’s public permissions under this license terminate
+automatically. Neither outcome requires another termination notice.
+
+(c) Knowing repeat within the same project. After a project or deployment
+corrects a breach identified in a notice effective for that project,
+immediate termination applies only to a knowing repeat of the same condition
+by that same project or deployment within 12 months after receipt of the
+earlier notice. The person directing or carrying out the later act must know
+of the earlier correction and knowingly violate the condition again. Public
+permissions terminate immediately for that project or deployment only upon
+receipt of a written repeat notice identifying both breaches and the facts
+supporting those findings. Identify the actual course, service, product or
+other operation responsible for each breach. Common ownership, shared IT
+infrastructure or knowledge elsewhere in the organization does not by itself
+satisfy this test. Instances traceable to one continuing omission count as
+one breach. A continuation of the same project under a new name, maintainer
+or release remains the same project.
+
+Other projects keep their permissions. Even after immediate project
+termination, the licensee has the full paragraph (b) period to correct the
+repeat after notice effective for the individual or organization as a whole.
+Correction within that period preserves its other projects. Only written
+reinstatement restores the terminated project. No notice or cure period
+authorizes conduct outside the grant.
+
+(d) Correction and survival. For missing credit, repair affected copies and
+materials under your control and send corrections to reasonably identifiable
+recipients. For anonymous downloads or archives, make the correction
+available through the original distribution channel where reasonably
+practicable. Cure does not waive claims already accrued, including before
+notice, or extend an expired trial. Relief is subject to applicable law.
+
+Termination applies across releases offered under this license within the
+terminated scope. Downloading a later release does not restore permission.
+Only express written reinstatement by the Licensor restores a terminated
+grant. Independently compliant recipients retain their grants. Separate
+written agreements govern their own termination. Sections 4(f), 5, 6 and 8,
+accrued claims, and this section’s termination and reinstatement rules
+survive. Credit and notice duties for copies or work produced before
+termination also survive, including section 4 credit when previously
+produced work is later shared. Survival does not authorize further use or
+distribution of covered code.
+
+8. Future releases and severability
+
+The Licensor may offer future releases on different terms without advance
+notice. Subject to section 7, the license supplied with a release continues
+to govern copies received and lawfully redistributed under it unless the
+recipient expressly agrees to different terms. If a provision is
+unenforceable, the remaining provisions continue to apply to the extent
+permitted by law.
