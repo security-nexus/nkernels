@@ -12,7 +12,7 @@ Three CUDA implementations from Glyphshell, presented with the code and a short 
 
 ## Engineering skills on display
 
-This is the native inference work I can build and explain:
+The kernels and native inference code I built:
 
 - **CUDA and SIMD programming.** I use warp shuffles, shared-memory reductions, and paired `half2` loads on the GPU, plus AVX2/FMA intrinsics in the [CPU projection path](native/quantization/grouped_qgemv_cpu.cpp).
 - **Low-bit inference kernels.** I decode packed INT4, Q4, and Q5 weights with group scales and reuse decoded weights across token tiles. See the [paired INT4](walkthroughs/paired-int4.md) and [grouped Q4/Q5](walkthroughs/grouped-q4-q5.md) walkthroughs.
